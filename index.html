@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#edf4ff">
+<title>English Slang Dictionary 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--ink:#14213d;--blue:#3569d4;--pale:#edf4ff;--line:#dce6f5;--muted:#71809b;--white:#fff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#eaf1fc,#f8faff 55%,#e8f0ff);color:var(--ink);font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;padding:28px}
+button{font:inherit}.app{width:min(1050px,100%);}.topline{display:flex;justify-content:space-between;align-items:center;margin:0 4px 14px;color:var(--muted);font:12px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.book{position:relative;min-height:650px;background:var(--white);border:1px solid #d8e2f1;border-radius:22px;box-shadow:0 28px 80px #1b37631c,0 4px 14px #1b37630c;overflow:hidden}.book:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#dbe4f2 10%,#dbe4f2 90%,transparent);opacity:.7;pointer-events:none}.page{display:none;min-height:650px;padding:62px 8%;animation:appear .35s ease}.page.active{display:flex;flex-direction:column}@keyframes appear{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:none}}.cover{justify-content:center;align-items:flex-start;background:radial-gradient(circle at 85% 18%,#dbe8ff 0,transparent 30%),linear-gradient(135deg,#fff,#f4f8ff)}.eyebrow{font:12px 'DM Mono',monospace;color:var(--blue);letter-spacing:.17em;text-transform:uppercase}.cover h1{font:800 clamp(52px,8vw,88px)/.98 'Playfair Display',serif;letter-spacing:-.055em;margin:28px 0 20px;max-width:700px}.cover h1 span{color:var(--blue);font-style:italic}.subtitle{max-width:500px;font-size:17px;line-height:1.7;color:#61718d}.cover-mark{position:absolute;right:9%;top:23%;width:185px;height:185px;border:1px solid #bfd1f1;border-radius:50%;display:grid;place-items:center;color:var(--blue);font:700 74px 'Playfair Display';transform:rotate(10deg)}.cover-mark:before,.cover-mark:after{content:"";position:absolute;inset:13px;border:1px solid #d5e1f5;border-radius:50%}.cover-mark:after{inset:-12px;border-style:dashed;opacity:.7}.credits{margin-top:auto;padding-top:48px;font-size:13px;color:var(--muted);line-height:1.9}.credits strong{color:var(--ink)}.page-head{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:25px}.page-head h2{font:700 36px 'Playfair Display',serif;margin:7px 0 0}.page-number{font:12px 'DM Mono',monospace;color:var(--muted)}.intro{color:var(--muted);font-size:14px;margin:-10px 0 24px}.words{display:grid;grid-template-columns:1fr 1fr;gap:12px}.word{border:1px solid var(--line);border-radius:13px;padding:16px 17px;background:#fff;transition:.2s}.word:hover{border-color:#9bb8ee;background:#f8fbff;transform:translateY(-2px)}.word-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.term{border:0;background:none;padding:0;color:var(--blue);font-size:18px;font-weight:800;cursor:pointer;text-align:left}.term:hover{text-decoration:underline;text-underline-offset:4px}.say{border:1px solid var(--line);background:#f5f8fe;border-radius:50%;width:30px;height:30px;cursor:pointer;color:var(--blue);flex:none}.say:hover{background:#e7efff}.meaning{font-size:13px;color:#35445e;line-height:1.5;margin:8px 0 5px}.example{font-size:12px;color:var(--muted);line-height:1.5;font-style:italic}.hint{font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:#8b9ab2;margin-top:12px}.back{justify-content:center;align-items:center;text-align:center;background:linear-gradient(145deg,#f7faff,#eaf2ff)}.back h2{font:700 clamp(42px,7vw,70px)/1.05 'Playfair Display',serif;margin:20px 0}.back p{max-width:470px;color:var(--muted);line-height:1.7}.back .credits{margin-top:50px}.controls{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 4px}.nav{display:flex;gap:9px}.nav button{border:1px solid #d5e0f1;background:#fff;color:var(--ink);padding:11px 17px;border-radius:10px;font-weight:700;cursor:pointer;transition:.2s}.nav button:hover:not(:disabled){background:var(--blue);border-color:var(--blue);color:#fff}.nav button:disabled{opacity:.35;cursor:not-allowed}.progress-wrap{display:flex;align-items:center;gap:12px;flex:1;max-width:330px}.progress{height:5px;border-radius:9px;background:#dbe5f4;overflow:hidden;flex:1}.progress span{display:block;height:100%;background:var(--blue);width:20%;transition:width .3s}.count{font:11px 'DM Mono',monospace;color:var(--muted);white-space:nowrap}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,15px);opacity:0;background:#14213d;color:white;padding:10px 16px;border-radius:30px;font-size:13px;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){body{padding:12px}.book,.page{min-height:700px}.page{padding:38px 7%}.book:before{display:none}.cover-mark{width:100px;height:100px;font-size:42px;right:8%;top:13%}.cover h1{font-size:56px;margin-top:80px}.words{grid-template-columns:1fr;gap:9px}.word{padding:13px 15px}.page-head h2{font-size:30px}.controls{flex-wrap:wrap}.progress-wrap{order:-1;max-width:none;flex-basis:100%}.nav{width:100%;justify-content:space-between}.nav button{flex:1}.topline{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="app">
+<div class="topline"><span>Language · Culture · 2026</span><span>Interactive edition</span></div>
+<section class="book" aria-label="Interactive English slang dictionary">
+<section class="page cover active" data-page="0">
+<div class="eyebrow">A modern guide · 2026 edition</div>
+<div class="cover-mark">S!</div>
+<h1>ENGLISH<br><span>SLANG</span><br>DICTIONARY</h1>
+<p class="subtitle">A little guide to the words, phrases and expressions people actually use online and in everyday conversations.</p>
+<div class="credits"><strong>Created by Ivan Savchenko and Misiachna Tina</strong><br>GRADE 11-A · 2026</div>
+</section>
+<section class="page" data-page="1">
+<header class="page-head"><div><div class="eyebrow">01 · Everyday internet</div><h2>Online & everyday</h2></div><div class="page-number">01 / 03</div></header>
+<p class="intro">Expressions you’ll see in chats, comments and everyday conversations.</p>
+<div class="words" id="words-1"></div><div class="hint">Tap a word to hear its pronunciation · Tap the speaker for an example</div>
+</section>
+<section class="page" data-page="2">
+<header class="page-head"><div><div class="eyebrow">02 · Reactions & feelings</div><h2>Reactions & vibes</h2></div><div class="page-number">02 / 03</div></header>
+<p class="intro">Short ways to react, describe a mood or show what you think.</p>
+<div class="words" id="words-2"></div><div class="hint">Tap a word to hear its pronunciation · Tap the speaker for an example</div>
+</section>
+<section class="page" data-page="3">
+<header class="page-head"><div><div class="eyebrow">03 · People & culture</div><h2>People & culture</h2></div><div class="page-number">03 / 03</div></header>
+<p class="intro">Slang for people, social situations and popular culture.</p>
+<div class="words" id="words-3"></div><div class="hint">Tap a word to hear its pronunciation · Tap the speaker for an example</div>
+</section>
+<section class="page back" data-page="4">
+<div class="eyebrow">End of dictionary · Keep exploring</div>
+<h2>Words change.<br><span style="color:var(--blue);font-style:italic">Language lives.</span></h2>
+<p>Slang is always evolving. Keep listening, keep learning and remember: the best way to understand a word is to notice how people use it.</p>
+<div class="credits"><strong>Created by Ivan Savchenko and Misiachna Tina</strong><br>GRADE 11-A · 2026</div>
+</section>
+</section>
+<footer class="controls">
+<div class="nav"><button id="prev" type="button" disabled>← Previous</button><button id="next" type="button">Next →</button></div>
+<div class="progress-wrap"><div class="progress"><span id="bar"></span></div><span class="count" id="count">01 / 05</span></div>
+</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const entries = {
+1:[
+["No cap","For real; I’m not lying.","“That movie was amazing, no cap.”"],
+["Bet","Okay; agreed; sounds good.","“Meet at six?” — “Bet.”"],
+["Low-key","A little; secretly; without making it obvious.","“I low-key love this song.”"],
+["High-key","Very much; openly; definitely.","“I high-key want to go.”"],
+["Vibe","The mood or atmosphere of a person or place.","“This café has a great vibe.”"],
+["Slay","To do something extremely well; look great.","“You slayed that presentation!”"],
+["Sus","Suspicious or not trustworthy.","“That excuse sounds sus.”"],
+["GOAT","Greatest of all time.","“She’s the GOAT at tennis.”"],
+["Flex","To show off something you’re proud of.","“He keeps flexing his new trainers.”"],
+["Ghost","To suddenly stop replying to someone.","“He ghosted the group chat.”"]
+],
+2:[
+["I'm dead","A playful way to say something is extremely funny or surprising.","“That meme — I’m dead.”"],
+["It's giving…","It has the style, mood or impression of…","“It’s giving summer holiday.”"],
+["Rent-free","Staying in your thoughts all the time.","“That catchy chorus lives rent-free in my head.”"],
+["Mid","Average; not especially good.","“The sequel was kind of mid.”"],
+["Ate","Did something exceptionally well.","“You ate that dance routine.”"],
+["Cringe","Awkward or embarrassing.","“That old video is so cringe.”"],
+["W","A win; something positive.","“Getting tickets was a huge W.”"],
+["L","A loss; a disappointing outcome.","“Missing the bus was an L.”"],
+["Real","Used to show strong agreement or understanding.","“I need a holiday.” — “Real.”"],
+["Delulu","Playfully short for delusional; often jokingly over-optimistic.","“I’m delulu enough to think I’ll meet my favourite actor.”"]
+],
+3:[
+["Rizz","Charm or skill at attracting someone’s attention.","“His rizz makes everyone laugh.”"],
+["NPC","A person acting predictably or without much originality; from gaming.","“I felt like an NPC following the same routine.”"],
+["Main character energy","Confidence and a sense of being the focus of your own story.","“She walked in with main character energy.”"],
+["BFFR","An abbreviation meaning “be for real”; used to express disbelief.","“BFFR, you finished the whole project already?”"],
+["Tea","Gossip or interesting news.","“Spill the tea — what happened?”"],
+["Stan","To be a very enthusiastic fan of someone or something.","“I stan that band.”"],
+["Bussin'","Extremely good, especially when describing food.","“These fries are bussin’.”"],
+["Era","A period or phase in someone’s life or interests.","“I’m in my reading era.”"],
+["Touch grass","A joking reminder to take a break from the internet.","“We’ve been gaming for hours — time to touch grass.”"],
+["Lore","The background story or history behind a person, thing or situation.","“There’s so much lore behind this joke.”"]
+]};
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+for(const [page,items] of Object.entries(entries)){
+ const root=document.getElementById('words-'+page);
+ root.innerHTML=items.map(([term,meaning,example])=>'<article class="word"><div class="word-top"><button class="term" type="button" data-say="'+escapeHTML(term)+'" aria-label="Pronounce '+escapeHTML(term)+'">'+escapeHTML(term)+'</button><button class="say" type="button" data-example="'+escapeHTML(example)+'" aria-label="Hear example">▶</button></div><p class="meaning">'+escapeHTML(meaning)+'</p><p class="example">'+escapeHTML(example)+'</p></article>').join('');
+}
+let current=0;
+const pages=[...document.querySelectorAll('.page')],prev=document.getElementById('prev'),next=document.getElementById('next'),bar=document.getElementById('bar'),count=document.getElementById('count'),toast=document.getElementById('toast');
+function chirp(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(540,c.currentTime);o.frequency.exponentialRampToValueAtTime(360,c.currentTime+.09);g.gain.setValueAtTime(.045,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.11);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.12);o.onended=()=>c.close();}catch(e){}}
+function showPage(n){current=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,i)=>p.classList.toggle('active',i===current));prev.disabled=current===0;next.disabled=current===pages.length-1;bar.style.width=((current+1)/pages.length*100)+'%';count.textContent=String(current+1).padStart(2,'0')+' / '+String(pages.length).padStart(2,'0');if(current!==0&&current!==4)pages[current].querySelector('.page-number').textContent=String(current).padStart(2,'0')+' / 03';}
+function speak(text){if(!('speechSynthesis'in window)){showToast('Speech is not supported in this browser.');return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.88;speechSynthesis.speak(u);}
+function showToast(t){toast.textContent=t;toast.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>toast.classList.remove('show'),1800);}
+prev.addEventListener('click',()=>{chirp();showPage(current-1)});next.addEventListener('click',()=>{chirp();showPage(current+1)});
+document.addEventListener('click',e=>{const word=e.target.closest('[data-say]');const example=e.target.closest('[data-example]');if(word){speak(word.dataset.say);showToast('Pronunciation: '+word.dataset.say);}else if(example){speak(example.dataset.example);showToast('Playing example');}});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&current<pages.length-1){chirp();showPage(current+1)}if(e.key==='ArrowLeft'&&current>0){chirp();showPage(current-1)}});
+showPage(0);
+</script>
+</body>
+</html>
